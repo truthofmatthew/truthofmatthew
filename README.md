@@ -1,4 +1,4 @@
-![Matthew Truth, Better Call Matt](images/better_call_matt_banner.png)
+![Matthew Truth, Better Call Matt: pointing at the camera with a 1999 pay phone in the Matrix style](images/better_call_matt_banner.jpg)
 
 # Hi, I'm Matthew Truth
 
