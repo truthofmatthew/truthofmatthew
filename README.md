@@ -13,7 +13,7 @@ I share open tools for product people and right-to-left design. Follow to get th
 ### What I'm building now
 
 - **Parandeban:** a knowledge base for Iran's birds, in more than one language. Ask a question in plain words, get an answer. It started as the birdwatching community I built years ago, which grew to over 12 million views a year.
-- **[Myna](https://github.com/truthofmatthew/myna):** puts an Android phone's texts, calls, clipboard and camera on the Mac, with no account and no server. On the phone it's also a full messaging app. Free and open source; [here's how it works](https://truthofmatthew.com/projects/myna/).
+- **[Myna](https://github.com/truthofmatthew/myna):** one language for your phone and Mac. Texts, calls and the clipboard from an Android phone come to the Mac and your replies go back, and the phone works as a webcam in Google Meet. No account, no server. On the phone it's also a full messaging app. Free and open source; [here's how it works](https://truthofmatthew.com/projects/myna/).
 - **[Figma-Plugin-Ebook-Creator](https://github.com/truthofmatthew/Figma-Plugin-Ebook-Creator):** turns Markdown or AI-generated text into styled, editable ebook pages in Figma, then exports the whole book as one PDF.
 
 ### Start here
